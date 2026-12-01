@@ -6,7 +6,7 @@ toolchain go1.26.10
 
 require (
 	github.com/coder/acp-go-sdk v0.13.5
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/sigstore/sigstore-go v1.3.0
 	golang.org/x/mod v0.41.0
